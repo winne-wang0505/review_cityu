@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSC6012 · 中英对照期末复习</title>
+<style>
+:root{color-scheme:light;--ink:#142f30;--muted:#526667;--line:#d4dfd8;--accent:#b8e58c;--paper:#f4f6f0;--panel:#fff;--nav:#102e2d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+button,input{font:inherit}
+button,summary{cursor:pointer}
+:focus-visible{outline:3px solid #b86b1c;outline-offset:4px}
+[hidden]{display:none!important}
+.shell{display:grid;grid-template-columns:17.75rem minmax(0,1fr);align-items:start;min-height:100vh}
+aside{position:sticky;top:0;height:100dvh;overflow:auto;background:var(--nav);color:#e2eee9;padding:0 1.3rem 1.3rem}
+.tools{position:sticky;top:0;background:var(--nav);padding:1.25rem 0 .75rem;z-index:1}
+.brand{display:block;color:var(--accent);font-weight:760;letter-spacing:.1em;margin-bottom:.7rem}
+label{display:block;font-size:.82rem;margin-bottom:.25rem}
+input{width:100%;min-width:0;color:white;background:#234542;border:1px solid #73968a;border-radius:.45rem;padding:.46rem .6rem}
+input::placeholder{color:#c0d4cd}
+#status{font-size:.8rem;margin:.42rem 0 0;color:#d2e5dc}
+nav section{border-top:1px solid #3b5a52;padding:.65rem 0}
+nav ul{padding:0;margin:.25rem 0 0;list-style:none;font-size:.82rem}
+nav li a{display:block;padding:.35rem .4rem;border-radius:.3rem}
+nav li a:hover,nav li a[aria-current]{background:#284c45}
+nav span,h2 span,h3 span,.quick span{display:block;font-size:.79em;font-weight:500}
+nav span{color:#bcd0c7}
+.group-link{display:block;font-weight:700}
+main{padding:clamp(1rem,3.5vw,3.25rem);width:min(100%,80rem);margin:auto}
+.front-index{background:var(--nav);color:white;border-radius:1rem;padding:clamp(1rem,3vw,2rem);margin-bottom:1.1rem;border-top:5px solid var(--accent)}
+.front-index h2{border:0;padding:0}
+.front-index h2 span,.front-index a span,#index-status{color:#c3dad0}
+.front-index h3{font-size:1rem;margin:0 0 .45rem}
+.front-index h3 span{color:#c3dad0}
+.index-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.index-grid section{background:#1f413a;border:1px solid #547369;border-radius:.5rem;padding:.8rem}
+.index-grid ul{list-style:none;padding:0;margin:0}
+.index-grid a{display:block;padding:.25rem;border-radius:.25rem}
+.index-grid a span{display:block;font-size:.75rem}
+.index-grid .sub-index{padding-left:.65rem;border-left:1px solid #688b77;margin:.2rem 0 .6rem;font-size:.85rem}
+.number{font-variant-numeric:tabular-nums;color:#256848;margin-right:.25em}
+aside .number,.front-index .number{color:var(--accent)}
+.subtopic{margin:.85rem 0;border-top:1px solid var(--line);padding:.7rem 0 0;scroll-margin-top:1rem}
+.subtopic h4{margin:0}
+.subtopic h4 span{display:block;color:var(--muted);font-size:.86rem;font-weight:500}
+.subtopic:target{outline:2px solid #64965c;outline-offset:3px}
+.hero{background:var(--nav);color:#fff;border-radius:1rem;padding:clamp(1.35rem,4vw,3.4rem);border-top:5px solid var(--accent)}
+.kicker{color:var(--accent);margin:0;font-weight:800;letter-spacing:.15em}
+h1{font-size:clamp(2rem,5vw,4.6rem);line-height:1.12;margin:.55rem 0;letter-spacing:-.04em}
+.lead{margin:0;color:#d3e6db;font-size:clamp(1rem,2.2vw,1.35rem)}
+.quick{margin-top:1.65rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.7rem}
+.quick a{position:relative;background:#20433b;border:1px solid #527067;border-radius:.55rem;padding:.7rem 1.45rem .7rem .65rem;font-weight:700}
+.quick span{color:#d4e5dc}
+.quick b{position:absolute;right:.55rem;top:.5rem;color:var(--accent)}
+.source-note{font-size:.9rem;margin:1.1rem 0;padding:.95rem 1rem;border-left:3px solid #578259;background:#e8efe4}
+.source-note span{display:block;color:var(--muted);margin-top:.25rem}
+.chapter{margin:2.45rem 0;scroll-margin-top:1rem}
+h2{border-top:2px solid #397457;padding-top:.65rem;margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,2rem)}
+h2 span,h3 span{color:var(--muted)}
+article{background:var(--panel);border:1px solid var(--line);border-radius:.65rem;padding:clamp(.9rem,2.6vw,1.7rem);margin:.8rem 0;scroll-margin-top:1rem}
+article:target,.chapter:target h2{outline:2px solid #64965c;outline-offset:3px}
+h3{font-size:1.22rem;margin:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:.85rem 0}
+.pair p{margin:0;overflow-wrap:anywhere}
+.pair p+ p{border-left:1px solid var(--line);padding-left:1rem;color:#334d4e}
+.formula{background:#eaf1e8;border-radius:.35rem;padding:.55rem .7rem;overflow-wrap:anywhere;font-family:ui-monospace,monospace}
+.example{background:#f4f7f0;padding:.8rem;border-radius:.35rem;margin:1rem 0}
+.example h4,.example-source{margin:0}
+.example h4 span,.example-source{color:var(--muted);font-size:.85rem}
+figure{margin:.65rem 0 .9rem}
+figcaption,.source-gap{color:var(--muted);font-size:.85rem}
+article details + details{margin-top:.55rem}
+details{border-top:1px solid var(--line);padding-top:.6rem}
+summary{color:#225c45;font-weight:700}
+summary span{font-size:.84em;font-weight:500;margin-left:.3rem}
+blockquote{margin:.55rem 0 0;border-left:2px solid #9ab79a;padding-left:.75rem;color:var(--muted)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+.reset{color:#225c45;background:white;border:1px solid #64965c;border-radius:.4rem;padding:.35rem .7rem}
+@media(max-width:800px){
+.shell{display:block}
+aside{position:relative;height:auto;padding-bottom:.5rem}
+.tools{position:static}
+nav{max-height:11rem;overflow:auto}
+}
+@media(max-width:560px){
+.index-grid{grid-template-columns:1fr}
+.pair{grid-template-columns:1fr;gap:.55rem}
+.pair p+ p{border-left:0;border-top:1px solid var(--line);padding:.55rem 0 0}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside>
+<div class="tools">
+<a class="brand" href="#top">DSC6012</a>
+<label for="search">搜索知识点、公式和原文 <span lang="en">/ Search</span></label>
+<input type="search" id="search" placeholder="ACF、可逆性、LSTM…" autocomplete="off">
+<p id="status" role="status"></p>
+</div>
+<nav aria-label="知识点索引 / Topic index"><section data-nav><a class="group-link" href="#exam">考试与成绩<span lang="en">Exam &amp; assessment</span></a><ul><li data-link="exam-time"><a href="#exam-time"><b class="number">01</b> 时间与考场<span lang="en">Time and venue</span></a></li><li data-link="exam-rules"><a href="#exam-rules"><b class="number">02</b> 携带物品与答题<span lang="en">Permitted materials and answer booklet</span></a></li><li data-link="exam-grades"><a href="#exam-grades"><b class="number">03</b> 评分权重与提交<span lang="en">Weights and submissions</span></a></li></ul></section><section data-nav><a class="group-link" href="#neural">神经网络<span lang="en">Neural networks</span></a><ul><li data-link="backprop"><a href="#backprop"><b class="number">04</b> 前向传播与反向传播<span lang="en">Forward pass and backpropagation</span></a></li><li data-link="rnn"><a href="#rnn"><b class="number">05</b> 循环神经网络与 LSTM<span lang="en">Recurrent networks and LSTM</span></a></li><li data-link="transformer"><a href="#transformer"><b class="number">06</b> 注意力与 Transformer<span lang="en">Attention and the Transformer</span></a></li></ul></section><section data-nav><a class="group-link" href="#models">时间序列模型<span lang="en">Time-series models</span></a><ul><li data-link="arma"><a href="#arma"><b class="number">07</b> AR、MA、ARMA 与差分<span lang="en">AR, MA, ARMA and differencing</span></a></li><li data-link="roots"><a href="#roots"><b class="number">08</b> 公因式、平稳性与可逆性<span lang="en">Common factors, stationarity and invertibility</span></a></li><li data-link="acf"><a href="#acf"><b class="number">09</b> ACF 与 PACF 识别<span lang="en">ACF and PACF identification</span></a></li></ul></section><section data-nav><a class="group-link" href="#forecast">预测与参数估计<span lang="en">Forecasting and estimation</span></a><ul><li data-link="linear"><a href="#linear"><b class="number">10</b> 最佳线性预测与多步递推<span lang="en">Best linear prediction and recursion</span></a></li><li data-link="yw"><a href="#yw"><b class="number">11</b> Yule–Walker 与 Durbin–Levinson<span lang="en">Yule–Walker and Durbin–Levinson</span></a></li><li data-link="backcasting"><a href="#backcasting"><b class="number">12</b> 逆向预测<span lang="en">Backcasting</span></a></li></ul></section></nav>
+</aside>
+<main id="top">
+<section class="front-index" id="quick-index" aria-labelledby="index-title">
+<h2 id="index-title">快速查阅 <span lang="en">Numbered topic index</span></h2>
+<label for="index-search">按序号或关键词查阅 <span lang="en">/ Search by number or keyword</span></label>
+<input type="search" id="index-search" placeholder="例如 07.2、白噪声、causal masking" autocomplete="off">
+<p id="index-status" role="status"></p>
+<div class="index-grid"><section data-quick-group><h3>考试与成绩<span lang="en">Exam &amp; assessment</span></h3><ul><li data-quick="exam-time"><a href="#exam-time"><b class="number">01</b> 时间与考场<span lang="en">Time and venue</span></a></li><li data-quick="exam-rules"><a href="#exam-rules"><b class="number">02</b> 携带物品与答题<span lang="en">Permitted materials and answer booklet</span></a></li><li data-quick="exam-grades"><a href="#exam-grades"><b class="number">03</b> 评分权重与提交<span lang="en">Weights and submissions</span></a></li></ul></section><section data-quick-group><h3>神经网络<span lang="en">Neural networks</span></h3><ul><li data-quick="backprop"><a href="#backprop"><b class="number">04</b> 前向传播与反向传播<span lang="en">Forward pass and backpropagation</span></a><ul class="sub-index"><li><a href="#backprop-1">04.1 激活函数与导数<span lang="en">Activations &amp; derivatives</span></a></li><li><a href="#backprop-2">04.2 链式法则与学习率<span lang="en">Chain rule &amp; learning rate</span></a></li></ul></li><li data-quick="rnn"><a href="#rnn"><b class="number">05</b> 循环神经网络与 LSTM<span lang="en">Recurrent networks and LSTM</span></a><ul class="sub-index"><li><a href="#rnn-1">05.1 时间反向传播与梯度<span lang="en">BPTT &amp; gradients</span></a></li><li><a href="#rnn-2">05.2 LSTM 三个门与状态<span lang="en">LSTM gates &amp; states</span></a></li></ul></li><li data-quick="transformer"><a href="#transformer"><b class="number">06</b> 注意力与 Transformer<span lang="en">Attention and the Transformer</span></a><ul class="sub-index"><li><a href="#transformer-1">06.1 自注意力与交叉注意力<span lang="en">Self-attention &amp; cross-attention</span></a></li><li><a href="#transformer-2">06.2 位置编码与因果掩码<span lang="en">Position encoding &amp; causal masking</span></a></li></ul></li></ul></section><section data-quick-group><h3>时间序列模型<span lang="en">Time-series models</span></h3><ul><li data-quick="arma"><a href="#arma"><b class="number">07</b> AR、MA、ARMA 与差分<span lang="en">AR, MA, ARMA and differencing</span></a><ul class="sub-index"><li><a href="#arma-1">07.1 白噪声与弱平稳<span lang="en">White noise &amp; weak stationarity</span></a></li><li><a href="#arma-2">07.2 普通差分与季节差分<span lang="en">Ordinary &amp; seasonal differencing</span></a></li><li><a href="#arma-3">07.3 MA(∞) 与冲击权重<span lang="en">MA(∞) &amp; shock weights</span></a></li></ul></li><li data-quick="roots"><a href="#roots"><b class="number">08</b> 公因式、平稳性与可逆性<span lang="en">Common factors, stationarity and invertibility</span></a><ul class="sub-index"><li><a href="#roots-1">08.1 最简阶数与单位圆边界<span lang="en">Minimal order &amp; unit-circle boundary</span></a></li><li><a href="#roots-2">08.2 因果性与可逆性的用途<span lang="en">What causality &amp; invertibility guarantee</span></a></li></ul></li><li data-quick="acf"><a href="#acf"><b class="number">09</b> ACF 与 PACF 识别<span lang="en">ACF and PACF identification</span></a><ul class="sub-index"><li><a href="#acf-1">09.1 ACF、ACVF 与归一化<span lang="en">ACF, ACVF &amp; normalization</span></a></li><li><a href="#acf-2">09.2 PACF 截尾与样本波动<span lang="en">PACF cutoff &amp; sampling variation</span></a></li></ul></li></ul></section><section data-quick-group><h3>预测与参数估计<span lang="en">Forecasting and estimation</span></h3><ul><li data-quick="linear"><a href="#linear"><b class="number">10</b> 最佳线性预测与多步递推<span lang="en">Best linear prediction and recursion</span></a><ul class="sub-index"><li><a href="#linear-1">10.1 正交方程与预测误差方差<span lang="en">Normal equations &amp; error variance</span></a></li><li><a href="#linear-2">10.2 创新项与有限历史初始化<span lang="en">Innovations &amp; finite-history initialization</span></a></li></ul></li><li data-quick="yw"><a href="#yw"><b class="number">11</b> Yule–Walker 与 Durbin–Levinson<span lang="en">Yule–Walker and Durbin–Levinson</span></a><ul class="sub-index"><li><a href="#yw-1">11.1 Toeplitz 矩阵与 Yule–Walker<span lang="en">Toeplitz matrix &amp; Yule–Walker</span></a></li><li><a href="#yw-2">11.2 Durbin–Levinson 更新式<span lang="en">Durbin–Levinson update</span></a></li></ul></li><li data-quick="backcasting"><a href="#backcasting"><b class="number">12</b> 逆向预测<span lang="en">Backcasting</span></a><ul class="sub-index"><li><a href="#backcasting-1">12.1 逆向投影与均值处理<span lang="en">Backward projection &amp; centering</span></a></li></ul></li></ul></section></div>
+</section>
+<header class="hero">
+<p class="kicker">DSC6012 · 期末复习</p>
+<h1>时间序列与神经网络</h1>
+<p class="lead" lang="en">Time Series &amp; Recurrent Neural Networks</p>
+<div class="quick" aria-label="分类跳转 / Jump to category"><a href="#exam">考试与成绩<span lang="en">Exam &amp; assessment</span><b aria-hidden="true">↗</b></a><a href="#neural">神经网络<span lang="en">Neural networks</span><b aria-hidden="true">↗</b></a><a href="#models">时间序列模型<span lang="en">Time-series models</span><b aria-hidden="true">↗</b></a><a href="#forecast">预测与参数估计<span lang="en">Forecasting and estimation</span><b aria-hidden="true">↗</b></a></div>
+</header>
+<p class="source-note">按《6012复习课》会议纪要整理，结合课程课件和复习讲义核对。引文标注 PDF 阅读器页码，从第 1 页计数。考试与评分以正式公告为准。<span lang="en">Organized around the review meeting notes and checked against the lecture slides and review handouts. Citations use PDF viewer page numbers, starting at 1. Check official notices for exam and grading details.</span></p>
+<div id="empty" hidden><p>没有找到匹配的知识点。 <span lang="en">No matching topics.</span></p><button class="reset" type="button">清空搜索 / Clear search</button></div>
+<section class="chapter" id="exam"><h2>考试与成绩<span lang="en">Exam &amp; assessment</span></h2><article id="exam-time" data-number="01"><h3><b class="number">01</b> 时间与考场<span lang="en">Time and venue</span></h3><div class="pair"><p>纪要记载考试在「本月 7 日」14:00–16:00，共两小时，考场有三个地点，按学号查询学院公告。纪要没有明确年月或具体地点，实际安排以学院公告为准。</p><p lang="en">The notes record an exam on the “7th of this month,” 14:00–16:00, with three venues assigned by student ID. The month, year and venue details need confirmation from the department’s notice.</p></div><p class="source-gap">依据会议纪要，具体安排待正式公告确认。 <span lang="en">Meeting notes. Confirm with the official notice.</span></p><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><blockquote>考试日期与时段：期末考试定于本月7日举行，考试时长为2小时，具体时间为下午2点至4点。</blockquote><blockquote>考场分配与查询：因考生人数较多，考试分为三个不同地点的考场，学生需根据学号在学院公告中查询具体考场。</blockquote></details></article><article id="exam-rules" data-number="02"><h3><b class="number">02</b> 携带物品与答题<span lang="en">Permitted materials and answer booklet</span></h3><div class="pair"><p>据纪要，可带无 AI 功能的纯计算器及纸质资料，电脑和平板等电子设备禁止携带。考场提供草稿纸。填写姓名和学号，并确认答题卡已交给工作人员。携带规定以正式公告为准。</p><p lang="en">The notes say that a non-AI calculator and printed materials are permitted, electronic devices such as computers and tablets are prohibited, and scratch paper is provided. Fill in your name and student ID and hand in the answer booklet. Confirm permitted materials with the official notice.</p></div><p class="source-gap">依据会议纪要，具体安排待正式公告确认。 <span lang="en">Meeting notes. Confirm with the official notice.</span></p><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><blockquote>可携带物品：允许携带无AI功能的纯计算器及纸质复习资料（如作业、笔记、课件），严禁携带电脑、iPad等电子设备。</blockquote><blockquote>试卷与答题规范：考场提供草稿纸，答题卡页数充足（约10至15页）；考生需在答题卡上清晰填写姓名与学号，并在交卷时确保答题卡被考场工作人员收走。</blockquote></details></article><article id="exam-grades" data-number="03"><h3><b class="number">03</b> 评分权重与提交<span lang="en">Weights and submissions</span></h3><div class="pair"><p>按 Lecture 1 第 4 页，期末考试占 50%，期中测验占 25%，作业占 25%，合计 100%。纪要称个人作业由各人提交，小组作业由组长提交一份。</p><p lang="en">Lecture 1, PDF page 4 sets the final exam at 50%, the midterm test at 25% and assignments at 25%, for a total of 100%. According to the meeting notes, each student submits their individual work, while the group leader submits one group copy.</p></div><details><summary>课件原文与页码 <span lang="en">Slide excerpts &amp; pages</span></summary><figure><figcaption>Lecture 1.pdf · PDF p. 4</figcaption><blockquote lang="en">25% test; 25% assignments; 50% final exam</blockquote></figure></details><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><p class="source-gap">以下为纪要原始记录；本页评分采用 Lecture 1 第 4 页。 <span lang="en">The grading scheme above follows Lecture 1, PDF page 4.</span></p><blockquote>成绩权重分配：期末考试占总成绩的15%，期中考试成绩与作业成绩各占25%。</blockquote><blockquote>作业提交与成绩确认：个人作业需确保全员提交，小组作业仅需组长提交一份即可；若系统显示成绩缺失，需向组长确认，系统内有成绩即代表全组获得同等分数。</blockquote></details></article></section><section class="chapter" id="neural"><h2>神经网络<span lang="en">Neural networks</span></h2><article id="backprop" data-number="04"><h3><b class="number">04</b> 前向传播与反向传播<span lang="en">Forward pass and backpropagation</span></h3><div class="pair"><p>隐藏层先计算仿射变换 z = Wx + b，再应用激活函数 a = σ(z)。非线性激活让网络可以表示非线性关系。前向传播计算预测与损失，反向传播按链式法则计算各层参数的梯度。梯度下降沿负梯度更新，收敛到全局最小值需要额外条件。</p><p lang="en">A hidden layer computes an affine map z = Wx + b and then applies an activation a = σ(z). Nonlinear activations let the network represent nonlinear relationships. The forward pass evaluates the prediction and loss. Backpropagation uses the chain rule to compute parameter gradients. Gradient descent takes a step against the gradient. A global minimum requires additional conditions.</p></div><p class="formula">θ ← θ − η∇θL，η &gt; 0</p><section class="subtopic" id="backprop-1" data-number="04.1"><h4><b class="number">04.1</b> 激活函数与导数<span lang="en">Activations &amp; derivatives</span></h4><div class="pair"><p>Sigmoid 的导数是 σ(z)[1−σ(z)]。ReLU(x)=max(0,x)，在正半轴导数为 1，在负半轴为 0；零点需由实现指定约定。</p><p lang="en">Sigmoid has derivative σ(z)[1−σ(z)]. ReLU(x)=max(0,x), with derivative 1 for positive inputs and 0 for negative inputs. The implementation specifies a convention at zero.</p></div><p class="example-source">Lecture 9 · PDF pp. 18–23（sigmoid 示例 / sigmoid example）</p></section><section class="subtopic" id="backprop-2" data-number="04.2"><h4><b class="number">04.2</b> 链式法则与学习率<span lang="en">Chain rule &amp; learning rate</span></h4><div class="pair"><p>每层先计算局部导数，再将上游梯度乘以局部导数向前一层传递。批量损失取均值时，批量梯度等于各样本梯度的均值。学习率控制更新幅度。</p><p lang="en">Multiply the incoming gradient by the local derivative to propagate it to the previous layer. With a mean batch loss, the batch gradient is the mean of the sample gradients. The learning rate controls the step size.</p></div><p class="example-source">Lecture 9 · PDF pp. 17–24</p></section><div class="example"><h4>课件例题 <span lang="en">/ Worked example</span></h4><p class="example-source">Lecture 9.pdf · PDF pp. 18–23</p><div class="pair"><p>两个隐藏单元 h₁、h₂ 以权重 w₅、w₆ 连到一个 sigmoid 输出。设 z = h₁w₅ + h₂w₆，ŷ = σ(z)，J = ½(ŷ − y)²。求 ∂J/∂w₅。</p><p lang="en">Two hidden units h₁ and h₂ feed one sigmoid output via weights w₅ and w₆. Let z = h₁w₅ + h₂w₆, ŷ = σ(z), and J = ½(ŷ − y)². Find ∂J/∂w₅.</p></div><details><summary>查看解法 <span lang="en">Solution</span></summary><div class="pair"><p>链式法则把梯度拆成 (∂J/∂ŷ)(∂ŷ/∂z)(∂z/∂w₅)，三项依次为 ŷ − y、ŷ(1 − ŷ)、h₁。答案是 (ŷ − y)ŷ(1 − ŷ)h₁。</p><p lang="en">The chain rule gives (∂J/∂ŷ)(∂ŷ/∂z)(∂z/∂w₅). The three factors are ŷ − y, ŷ(1 − ŷ), and h₁, giving (ŷ − y)ŷ(1 − ŷ)h₁.</p></div></details></div><details><summary>课件原文与页码 <span lang="en">Slide excerpts &amp; pages</span></summary><figure><figcaption>Lecture 9.pdf · PDF p. 20–23</figcaption><blockquote lang="en">Gradient of the loss function with respect to the output</blockquote><blockquote lang="en">Chain Rule Combination</blockquote></figure></details><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><blockquote>非线性转换机制：标准统计模型依赖线性假设，而神经网络通过隐藏层将线性变换转换为非线性操作，利用激活函数判断神经元是否被输入激活。</blockquote><blockquote>前向传播与反向传播：信息按输入层到隐藏层再到输出层的顺序进行前向传播；反向传播则从输出层开始，利用链式法则将误差逐步传递回各层参数以计算梯度。</blockquote><blockquote>参数更新逻辑：通过最小化预测值与真实值之间的损失函数，利用学习率乘以梯度来迭代更新参数，直至损失函数达到最小值。</blockquote></details></article><article id="rnn" data-number="05"><h3><b class="number">05</b> 循环神经网络与 LSTM<span lang="en">Recurrent networks and LSTM</span></h3><div class="pair"><p>RNN 用当前输入 xₜ 和上一时刻隐藏状态 hₜ₋₁ 更新 hₜ，跨时间共享参数。普通 RNN 可能遇到梯度消失或爆炸。LSTM 用遗忘门、输入门、输出门和细胞状态控制保留、写入和读出，有助于学习长程依赖。</p><p lang="en">An RNN updates hₜ from the current input xₜ and previous hidden state hₜ₋₁, sharing parameters across time. Vanilla RNNs can suffer from vanishing or exploding gradients. An LSTM uses forget, input and output gates with a cell state to control retention, writing and readout, helping it learn long-range dependencies.</p></div><p class="formula">hₜ = σ(Wₓxₜ + Wₕhₜ₋₁ + b)</p><section class="subtopic" id="rnn-1" data-number="05.1"><h4><b class="number">05.1</b> 时间反向传播与梯度<span lang="en">BPTT &amp; gradients</span></h4><div class="pair"><p>将 RNN 按时间展开，损失的梯度会通过各时间步传回共享参数。沿链路反复乘状态转移的雅可比矩阵，可能造成梯度消失或爆炸。</p><p lang="en">Unroll the RNN over time and propagate loss gradients across time steps to the shared parameters. Repeated multiplication by state-transition Jacobians can cause vanishing or exploding gradients.</p></div><p class="example-source">Lecture 10 · PDF pp. 38, 48</p></section><section class="subtopic" id="rnn-2" data-number="05.2"><h4><b class="number">05.2</b> LSTM 三个门与状态<span lang="en">LSTM gates &amp; states</span></h4><div class="pair"><p>遗忘门决定保留多少旧细胞状态，输入门调节候选写入量，输出门调节从新细胞状态读出的隐藏状态。门权重由 sigmoid 约束在 0 与 1 之间。</p><p lang="en">The forget gate scales the old cell state, the input gate scales the candidate write, and the output gate scales the hidden state readout from the updated cell state. Sigmoid bounds gate values between 0 and 1.</p></div><p class="example-source">Lecture 10 · PDF pp. 61–64</p></section><div class="example"><h4>课件例题 <span lang="en">/ Worked example</span></h4><p class="example-source">Lecture 10.pdf · PDF pp. 61–64</p><div class="pair"><p>课件图示中，LSTM 细胞状态还保存着上一话题的信息。用门控公式说明当前步如何保留旧信息、写入新信息，并产生隐藏状态。</p><p lang="en">The slide shows an LSTM cell state still carrying information about a previous topic. Use the gate equations to explain how the next step retains old information, writes new information, and produces a hidden state.</p></div><details><summary>查看解法 <span lang="en">Solution</span></summary><div class="pair"><p>遗忘门 fₜ 缩放旧状态，输入门 iₜ 缩放候选状态 C̃ₜ，因此 Cₜ = fₜ ⊙ Cₜ₋₁ + iₜ ⊙ C̃ₜ。输出门给出 hₜ = oₜ ⊙ tanh(Cₜ)。⊙ 表示逐元素相乘。</p><p lang="en">The forget gate fₜ scales the old state and the input gate iₜ scales the candidate C̃ₜ, so Cₜ = fₜ ⊙ Cₜ₋₁ + iₜ ⊙ C̃ₜ. The output gate gives hₜ = oₜ ⊙ tanh(Cₜ). The operator ⊙ denotes elementwise multiplication.</p></div></details></div><details><summary>课件原文与页码 <span lang="en">Slide excerpts &amp; pages</span></summary><figure><figcaption>Lecture 10.pdf · PDF p. 38, 48</figcaption><blockquote lang="en">Forward propagation equations</blockquote><blockquote lang="en">Has trouble actually making use of long-range context</blockquote></figure><figure><figcaption>Lecture 10.pdf · PDF p. 61–64</figcaption><blockquote lang="en">The cell state forgets some info, then it’s simultaneously updated by us adding to it.</blockquote></figure></details><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><blockquote>RNN的时序依赖：循环神经网络通过连接隐藏层内的神经元，使当前时刻的神经元不仅能接收当前输入，还能接收前一时刻的隐藏状态，从而有效捕捉历史数据的相关性。</blockquote><blockquote>LSTM的长程记忆：长短期记忆网络使用门控机制替代简单的非线性变换，能够控制信息的传递路径，有效解决了RNN难以捕捉长时间序列信息的缺陷。</blockquote></details></article><article id="transformer" data-number="06"><h3><b class="number">06</b> 注意力与 Transformer<span lang="en">Attention and the Transformer</span></h3><div class="pair"><p>自注意力按查询向量与键向量的相似度给值向量加权。时序模型需要以某种方式提供顺序信息，例如位置编码。自回归预测中，因果掩码可阻止模型读取未来位置。Transformer 与 RNN 的预测表现取决于数据和任务。</p><p lang="en">Self-attention weights value vectors by query–key similarity. Temporal models need a way to encode order, such as positional encodings. In autoregressive forecasting, a causal mask prevents access to later positions. Predictive performance relative to an RNN depends on the data and task.</p></div><p class="formula">Attention(Q,K,V) = softmax(QKᵀ/√dₖ)V</p><section class="subtopic" id="transformer-1" data-number="06.1"><h4><b class="number">06.1</b> 自注意力与交叉注意力<span lang="en">Self-attention &amp; cross-attention</span></h4><div class="pair"><p>自注意力的 Q、K、V 来自同一序列。编码器–解码器交叉注意力的 Q 来自解码器，K、V 来自编码器。softmax 对每个查询沿键的位置归一化。</p><p lang="en">In self-attention, Q, K and V come from the same sequence. In encoder–decoder cross-attention, Q comes from the decoder and K and V come from the encoder. Softmax normalizes over key positions for each query.</p></div><p class="example-source">Lecture 10 · PDF pp. 72–73</p></section><section class="subtopic" id="transformer-2" data-number="06.2"><h4><b class="number">06.2</b> 位置编码与因果掩码<span lang="en">Position encoding &amp; causal masking</span></h4><div class="pair"><p>位置编码提供顺序信息。对右移后的解码器输入，因果掩码屏蔽当前输入位置之后的键。当前位置本身可见，它含的是预测目标的前一词。</p><p lang="en">Positional encoding supplies order information. With right-shifted decoder inputs, a causal mask blocks keys after the current input position. The current position is visible and contains the token before the prediction target.</p></div><p class="example-source">Lecture 10 · PDF pp. 72–73</p></section><div class="example"><h4>课件例题 <span lang="en">/ Worked example</span></h4><p class="example-source">Lecture 10.pdf · PDF p. 73</p><div class="pair"><p>课件用「person wearing hat」展示解码器。生成 wearing 时，掩码自注意力可以读到哪些解码器输入？交叉注意力又读取什么？</p><p lang="en">The slide illustrates the decoder with “person wearing hat.” When predicting wearing, which decoder inputs are visible to masked self-attention, and what does cross-attention read?</p></div><details><summary>查看解法 <span lang="en">Solution</span></summary><div class="pair"><p>训练时目标序列右移，预测 wearing 的位置可读到 [START] 和 person。该位置的掩码自注意力屏蔽后续位置。交叉注意力读取编码器输出。</p><p lang="en">During training the target sequence is shifted right. The position predicting wearing can attend to [START] and person. Its masked self-attention blocks later positions. Cross-attention reads the encoder outputs.</p></div></details></div><details><summary>课件原文与页码 <span lang="en">Slide excerpts &amp; pages</span></summary><figure><figcaption>Lecture 10.pdf · PDF p. 72–73</figcaption><blockquote lang="en">Self-attention is the only interaction between vectors.</blockquote><blockquote lang="en">Masked Self-attention only interacts with past inputs.</blockquote></figure></details><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><blockquote>模型性能优势：Transformer作为当前最先进的模型，在处理时间序列序列时往往能取得比RNN更好的性能表现。</blockquote></details></article></section><section class="chapter" id="models"><h2>时间序列模型<span lang="en">Time-series models</span></h2><article id="arma" data-number="07"><h3><b class="number">07</b> AR、MA、ARMA 与差分<span lang="en">AR, MA, ARMA and differencing</span></h3><div class="pair"><p>AR 使用滞后观测值。MA 使用当前与滞后的创新项（不可预测的随机冲击）。ARMA 同时包含两者。弱平稳要求均值恒定、自协方差只依赖滞后。若序列经 d 次差分后可用平稳 ARMA(p,q) 建模，原序列可用 ARIMA(p,d,q) 描述。差分次数应按数据判断。</p><p lang="en">AR uses lagged observations. MA uses current and lagged innovations (unpredictable shocks). ARMA combines both. Weak stationarity requires a constant mean and autocovariances that depend only on lag. If a series admits a stationary ARMA(p,q) model after d differences, the original series can be described by ARIMA(p,d,q). Choose the differencing order from the data.</p></div><p class="formula">零均值 ARMA / Zero-mean ARMA · φ(B)Xₜ = θ(B)εₜ，BXₜ = Xₜ₋₁，ΔXₜ = (1−B)Xₜ</p><section class="subtopic" id="arma-1" data-number="07.1"><h4><b class="number">07.1</b> 白噪声与弱平稳<span lang="en">White noise &amp; weak stationarity</span></h4><div class="pair"><p>本页采用零均值白噪声：方差恒定，非零滞后的协方差为零。白噪声的定义只要求不相关，独立性需要额外假设。弱平稳要求有限二阶矩、均值恒定、协方差只依赖滞后。</p><p lang="en">Here white noise has zero mean, constant variance and zero covariance at nonzero lags. Independence requires an additional assumption. Weak stationarity requires finite second moments, constant mean, and covariance depending only on lag.</p></div><p class="example-source">Review part 1 · PDF pp. 7, 32</p></section><section class="subtopic" id="arma-2" data-number="07.2"><h4><b class="number">07.2</b> 普通差分与季节差分<span lang="en">Ordinary &amp; seasonal differencing</span></h4><div class="pair"><p>普通一阶差分为 Xₜ−Xₜ₋₁，周期为 s 的季节差分为 Xₜ−Xₜ₋ₛ，对应 1−B 和 1−Bˢ。差分后仍要检查均值和相关结构。</p><p lang="en">An ordinary first difference is Xₜ−Xₜ₋₁. A seasonal difference of period s is Xₜ−Xₜ₋ₛ. The operators are 1−B and 1−Bˢ, respectively. Check the resulting mean and dependence structure.</p></div><p class="example-source">Review part 1 · PDF pp. 12, 35</p></section><section class="subtopic" id="arma-3" data-number="07.3"><h4><b class="number">07.3</b> MA(∞) 与冲击权重<span lang="en">MA(∞) &amp; shock weights</span></h4><div class="pair"><p>因果 ARMA 的冲击权重由 Ψ(B)=θ(B)/φ(B) 的幂级数给出。用 φ(B)Ψ(B)=θ(B) 对齐各阶 B 的系数，即可逐项求出 ψ₀、ψ₁、ψ₂ 等。</p><p lang="en">The causal ARMA shock weights come from the power series Ψ(B)=θ(B)/φ(B). Match powers of B on both sides of φ(B)Ψ(B)=θ(B) to obtain ψ₀, ψ₁, ψ₂ and subsequent weights.</p></div><p class="example-source">Review part 2 · PDF pp. 31–34</p></section><div class="example"><h4>课件例题 <span lang="en">/ Worked example</span></h4><p class="example-source">Review part 2.pdf · PDF pp. 31–33</p><div class="pair"><p>将 Xₜ = 0.9Xₜ₋₁ + εₜ + 0.5εₜ₋₁ 改写成 MA(∞) 形式，求前四个冲击权重。</p><p lang="en">Write Xₜ = 0.9Xₜ₋₁ + εₜ + 0.5εₜ₋₁ as an MA(∞) and find the first four shock weights.</p></div><details><summary>查看解法 <span lang="en">Solution</span></summary><div class="pair"><p>展开 (1 + 0.5B)/(1 − 0.9B)。常数项是 1，B 的系数是 0.9 + 0.5 = 1.4，以后每阶乘 0.9。前四项为 1、1.4、1.26、1.134。</p><p lang="en">Expand (1 + 0.5B)/(1 − 0.9B). The constant is 1 and the coefficient of B is 0.9 + 0.5 = 1.4. Subsequent coefficients each multiply the previous one by 0.9. The first four weights are 1, 1.4, 1.26 and 1.134.</p></div></details></div><details><summary>课件原文与页码 <span lang="en">Slide excerpts &amp; pages</span></summary><figure><figcaption>Review part 1.pdf · PDF p. 12, 43–49</figcaption><blockquote lang="en">This is seasonal differencing (with a period of 365 days):</blockquote><blockquote lang="en">Autoregressive characteristic polynomial</blockquote></figure></details><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><blockquote>AR与MA模型区分：自回归模型（AR）假设当前值依赖于历史数据，而移动平均模型（MA）则假设当前值受近期突发外部事件（如突发新闻）的随机冲击影响。</blockquote><blockquote>ARMA模型与差分处理：ARMA模型结合了AR与MA的特性，但在处理非平稳的真实世界信号时，通常需要先进行差分操作，转化为平稳过程后再使用ARMA模型进行分析。</blockquote></details></article><article id="roots" data-number="08"><h3><b class="number">08</b> 公因式、平稳性与可逆性<span lang="en">Common factors, stationarity and invertibility</span></h3><div class="pair"><p>按下列约定先化简 AR 与 MA 的公因式，再判断剩余因子。因果平稳 ARMA 要求 AR 多项式的根全部位于单位圆外，可逆性要求 MA 多项式的根全部位于单位圆外。MA(1) 的可逆条件是 |θ₁| &lt; 1。高阶 MA 应求根，逐个检查系数的绝对值无法代替求根。</p><p lang="en">Under the convention below, reduce common AR and MA factors before checking the remaining factors. A causal stationary ARMA model requires every AR root outside the unit circle. Invertibility requires every MA root outside the unit circle. For MA(1), invertibility means |θ₁| &lt; 1. For higher orders, check polynomial roots directly.</p></div><p class="formula">φ(z) = 1 − φ₁z − ⋯ − φₚzᵖ，θ(z) = 1 + θ₁z + ⋯ + θ_q z^q</p><section class="subtopic" id="roots-1" data-number="08.1"><h4><b class="number">08.1</b> 最简阶数与单位圆边界<span lang="en">Minimal order &amp; unit-circle boundary</span></h4><div class="pair"><p>先把所有项移入相应的 AR、MA 多项式，再消去公因式。最简模型的 p、q 分别是剩余多项式的次数。根的模必须严格大于 1；等于 1 也不满足根条件。</p><p lang="en">Collect terms into the AR and MA polynomials, then cancel common factors. The degrees of the reduced polynomials give p and q. The relevant roots must have modulus strictly greater than 1, so a unit root fails the test.</p></div><p class="example-source">Review part 1 · PDF p. 49；Review part 2 · PDF p. 18</p></section><section class="subtopic" id="roots-2" data-number="08.2"><h4><b class="number">08.2</b> 因果性与可逆性的用途<span lang="en">What causality &amp; invertibility guarantee</span></h4><div class="pair"><p>因果性给出只依赖当前及过去冲击的表示。可逆性给出由当前及过去观测恢复创新项的稳定表示。分别对 φ 和 θ 求根。</p><p lang="en">Causality gives a representation using current and past shocks. Invertibility gives a stable representation for recovering innovations from current and past observations. Check the roots of φ and θ, respectively.</p></div><p class="example-source">Review part 1 · PDF p. 49；Review part 2 · PDF p. 18</p></section><div class="example"><h4>课件例题 <span lang="en">/ Worked example</span></h4><p class="example-source">Review part 1.pdf · PDF p. 49 · 题 5(b) / Exercise 5(b)</p><div class="pair"><p>给定 Xₜ = Xₜ₋₁ − 0.50Xₜ₋₂ + εₜ − εₜ₋₁，判断模型阶数、因果性和可逆性。</p><p lang="en">Given Xₜ = Xₜ₋₁ − 0.50Xₜ₋₂ + εₜ − εₜ₋₁, determine its order, causality and invertibility.</p></div><details><summary>查看解法 <span lang="en">Solution</span></summary><div class="pair"><p>φ(z) = 1 − z + 0.50z²，θ(z) = 1 − z。两者无公因式，因此为 ARMA(2,1)。AR 根为 1 ± i，模为 √2，故模型因果。MA 根是 1，位于单位圆上，故模型不可逆。</p><p lang="en">The polynomials φ(z) = 1 − z + 0.50z² and θ(z) = 1 − z have no common factor, giving ARMA(2,1). The AR roots 1 ± i have modulus √2, so the model is causal. The MA root is 1 on the unit circle, so the model is noninvertible.</p></div></details></div><details><summary>课件原文与页码 <span lang="en">Slide excerpts &amp; pages</span></summary><figure><figcaption>Review part 1.pdf · PDF p. 49</figcaption><blockquote lang="en">watch out for parameter redundancy</blockquote></figure><figure><figcaption>Review part 2.pdf · PDF p. 18</figcaption><blockquote lang="en">invertible if and only if all roots of its moving average polynomial lie outside the unit circle</blockquote></figure></details><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><blockquote>参数冗余消除：ARMA模型中存在参数冗余，需通过提取并移除AR部分与MA部分参数函数中的公因式来进行参数化简。</blockquote><blockquote>平稳性与可逆性判定：AR模型的平稳性取决于其特征多项式的根是否在单位圆外；MA模型的可逆性则取决于其参数模长是否小于1（即根在单位圆外）。</blockquote></details></article><article id="acf" data-number="09"><h3><b class="number">09</b> ACF 与 PACF 识别<span lang="en">ACF and PACF identification</span></h3><div class="pair"><p>ACF 是自相关函数，ρ(k)=γ(k)/γ(0)。PACF 是剔除中间滞后项的线性影响后，间隔 k 的两个观测之间的相关。理论上，因果 AR(p) 的 ACF 拖尾、PACF 在 p 阶后为零。可逆 MA(q) 的 ACF 在 q 阶后为零、PACF 拖尾。一般的混合 ARMA 模型两者均拖尾。样本图会有波动，应把截尾特征作为候选阶数的线索。</p><p lang="en">The autocorrelation function (ACF) is ρ(k)=γ(k)/γ(0). The partial autocorrelation function (PACF) measures the correlation at lag k after removing the linear effect of intermediate lags. In theory, a causal AR(p) has a tailing ACF and a PACF that is zero after lag p. An invertible MA(q) has an ACF that is zero after lag q and a tailing PACF. A typical mixed ARMA has tails in both. Sampling noise makes these patterns clues for order selection.</p></div><section class="subtopic" id="acf-1" data-number="09.1"><h4><b class="number">09.1</b> ACF、ACVF 与归一化<span lang="en">ACF, ACVF &amp; normalization</span></h4><div class="pair"><p>对弱平稳序列，γ(k)=Cov(Xₜ,Xₜ₋ₖ)，ρ(k)=γ(k)/γ(0)，其中 γ(0)&gt;0。ρ(0)=1，且实值序列有 γ(−k)=γ(k)。</p><p lang="en">For a weakly stationary series, γ(k)=Cov(Xₜ,Xₜ₋ₖ) and ρ(k)=γ(k)/γ(0), with γ(0)&gt;0. Hence ρ(0)=1, and γ(−k)=γ(k) for a real-valued series.</p></div><p class="example-source">Review part 1 · PDF pp. 28–32</p></section><section class="subtopic" id="acf-2" data-number="09.2"><h4><b class="number">09.2</b> PACF 截尾与样本波动<span lang="en">PACF cutoff &amp; sampling variation</span></h4><div class="pair"><p>k 阶 PACF 可用 k 阶线性预测中最后一个系数表示。理论截尾表示指定阶数之后各项为零；样本图只近似这个性质，不能要求柱高严格为零。</p><p lang="en">The lag-k PACF equals the last coefficient in the order-k linear predictor. A theoretical cutoff means zero values after the specified lag. Sample bars only approximate this property.</p></div><p class="example-source">Review part 2 · PDF pp. 37–50</p></section><div class="example"><h4>课件例题 <span lang="en">/ Worked example</span></h4><p class="example-source">Review part 2.pdf · PDF pp. 52–56</p><div class="pair"><p>取课件图中的 MA(1) 参数 θ = 0.5。求 ρ(1)、ρ(2) 与二阶 PACF，并判断哪个函数截尾。</p><p lang="en">Use the MA(1) curve with θ = 0.5. Find ρ(1), ρ(2) and the lag-2 PACF, and identify which function cuts off.</p></div><details><summary>查看解法 <span lang="en">Solution</span></summary><div class="pair"><p>ρ(1) = θ/(1+θ²) = 0.4，ρ(2) = 0。二阶 PACF = [ρ(2) − ρ(1)²]/[1 − ρ(1)²] = −4/21。该 MA(1) 的 ACF 在第 1 阶后截尾，PACF 拖尾。</p><p lang="en">Here ρ(1) = θ/(1+θ²) = 0.4 and ρ(2) = 0. The lag-2 PACF is [ρ(2) − ρ(1)²]/[1 − ρ(1)²] = −4/21. The ACF cuts off after lag 1 and the PACF tails off.</p></div></details></div><details><summary>课件原文与页码 <span lang="en">Slide excerpts &amp; pages</span></summary><figure><figcaption>Review part 2.pdf · PDF p. 49</figcaption><blockquote lang="en">For an AR(p) model, the precise property of its partial autocorrelation function (PACF) is that it &quot;cuts off&quot; after lag p.</blockquote></figure></details><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><blockquote>ACF与PACF特征对比：AR模型的ACF呈现逐渐衰减特征，而PACF在滞后阶数P处突然截断；MA模型的特征则与此相反。</blockquote></details></article></section><section class="chapter" id="forecast"><h2>预测与参数估计<span lang="en">Forecasting and estimation</span></h2><article id="linear" data-number="10"><h3><b class="number">10</b> 最佳线性预测与多步递推<span lang="en">Best linear prediction and recursion</span></h3><div class="pair"><p>最佳线性预测是到已观测变量线性张成空间的均方投影（先中心化或加入常数项），预测误差与每个预测变量正交。条件期望是所有平方可积预测器中的均方最优解，在联合高斯等条件下可与线性预测一致。对因果可逆 ARMA，从完整历史恢复已发生的创新项，在线性预测中给未来创新项取零，并用已得到的预测递推后续期数。</p><p lang="en">Best linear prediction is the mean-square projection onto the span of centered observations with the mean restored, or onto a span that includes an intercept, with a prediction error orthogonal to every predictor. Conditional expectation minimizes MSE over all square-integrable predictors and can coincide with linear prediction, for example under joint Gaussianity. For causal invertible ARMA with the full past, recover past innovations, set future innovation forecasts to zero for the linear predictor and recursively substitute forecasts for future observations.</p></div><p class="formula">零均值 AR(1) / Zero-mean AR(1)  ·  X̂ₜ₊ₕ|ₜ = φʰXₜ</p><section class="subtopic" id="linear-1" data-number="10.1"><h4><b class="number">10.1</b> 正交方程与预测误差方差<span lang="en">Normal equations &amp; error variance</span></h4><div class="pair"><p>对中心化变量，令 Γ 为预测变量的协方差矩阵，c 为它们与目标的协方差向量。最优系数满足 Γa=c，误差方差为 Var(目标)−aᵀc。</p><p lang="en">For centered variables, let Γ be the predictors’ covariance matrix and c their covariance vector with the target. The optimal coefficient vector satisfies Γa=c, and error variance is Var(target)−aᵀc.</p></div><p class="example-source">Lecture 7 · PDF pp. 9–11, 26</p></section><section class="subtopic" id="linear-2" data-number="10.2"><h4><b class="number">10.2</b> 创新项与有限历史初始化<span lang="en">Innovations &amp; finite-history initialization</span></h4><div class="pair"><p>一步线性预测误差与过去观测正交。无限历史下，可逆模型允许从过去观测恢复冲击；有限样本用 ARMA 残差递推时，课件用零初始化作为近似。未来冲击在线性预测中取零。</p><p lang="en">One-step linear prediction errors are orthogonal to past observations. With the infinite past, invertibility allows shocks to be recovered from observations. For finite-sample ARMA residual recursion, the slides use zero initialization as an approximation. Future shocks have zero linear predictions.</p></div><p class="example-source">Lecture 8 · PDF pp. 1–4；Lecture9details · PDF pp. 1–7</p></section><div class="example"><h4>课件例题 <span lang="en">/ Worked example</span></h4><p class="example-source">Lecture9details.pdf · PDF pp. 2–6</p><div class="pair"><p>对课件中的零均值 ARMA(1,1)，Xₜ = φXₜ₋₁ + εₜ + θεₜ₋₁。用截至 n 的观测写出一步和两步预测。以 ε̂ₙ 表示已发生冲击的估计。</p><p lang="en">For the zero-mean ARMA(1,1) on the slides, Xₜ = φXₜ₋₁ + εₜ + θεₜ₋₁. Write the one- and two-step forecasts based on observations through n. Use ε̂ₙ for the estimated latest shock.</p></div><details><summary>查看解法 <span lang="en">Solution</span></summary><div class="pair"><p>一步为 X̂ₙ₊₁|ₙ = φXₙ + θε̂ₙ。两步为 X̂ₙ₊₂|ₙ = φX̂ₙ₊₁|ₙ，因为两项冲击 εₙ₊₂ 和 εₙ₊₁ 都尚未发生，在线性预测中取零。</p><p lang="en">The one-step forecast is X̂ₙ₊₁|ₙ = φXₙ + θε̂ₙ. The two-step forecast is X̂ₙ₊₂|ₙ = φX̂ₙ₊₁|ₙ because both shocks, εₙ₊₂ and εₙ₊₁, are future shocks and have zero linear predictions.</p></div></details></div><details><summary>课件原文与页码 <span lang="en">Slide excerpts &amp; pages</span></summary><figure><figcaption>Lecture 7.pdf · PDF p. 11</figcaption><blockquote lang="en">the prediction error is orthogonal (uncorrelated) to all variables used for prediction.</blockquote></figure><figure><figcaption>Lecture9details.pdf · PDF p. 3</figcaption><blockquote lang="en">the conditional expectation of a future random noise term equals 0</blockquote></figure></details><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><blockquote>最佳线性预测器：最佳线性预测器通过求解特定方程，旨在最小化预测值与实际值之间的均方误差。</blockquote><blockquote>基于无限历史的递归预测：在预测未来值时，假设历史数据无限长，利用条件期望计算未来值，并忽略发生在很久以前的随机冲击影响，通过递归方式逐步推导未来多步的预测结果。</blockquote></details></article><article id="yw" data-number="11"><h3><b class="number">11</b> Yule–Walker 与 Durbin–Levinson<span lang="en">Yule–Walker and Durbin–Levinson</span></h3><div class="pair"><p>对平稳 AR(p)，Yule–Walker 方程用自协方差 γ(k) 建立 Toeplitz 线性系统。将 γ 替换为样本估计即可估计 AR 系数。Durbin–Levinson 利用 Toeplitz 结构，从 n−1 阶系数和预测误差方差递推到 n 阶，最后一个预测系数等于第 n 阶 PACF。</p><p lang="en">For a stationary AR(p), Yule–Walker equations use autocovariances γ(k) to form a Toeplitz linear system. Substituting sample estimates gives AR coefficient estimates. Durbin–Levinson exploits the Toeplitz structure to update prediction coefficients and error variance from order n−1 to n. The last coefficient is the PACF at lag n.</p></div><p class="formula">γ(k) = Σⱼ₌₁ᵖ φⱼγ(k−j)，k = 1,…,p</p><section class="subtopic" id="yw-1" data-number="11.1"><h4><b class="number">11.1</b> Toeplitz 矩阵与 Yule–Walker<span lang="en">Toeplitz matrix &amp; Yule–Walker</span></h4><div class="pair"><p>Γ 的第 (i,j) 项为 γ(|i−j|)，同一对角线元素相同。右侧是从 γ(1) 到 γ(p) 的向量。自协方差换成样本估计后可用于估计 AR 系数。</p><p lang="en">Entry (i,j) of Γ is γ(|i−j|), constant along each diagonal. The right-hand side runs from γ(1) to γ(p). Replacing the autocovariances with sample estimates gives AR coefficient estimates.</p></div><p class="example-source">Lecture 7 · PDF pp. 38–39</p></section><section class="subtopic" id="yw-2" data-number="11.2"><h4><b class="number">11.2</b> Durbin–Levinson 更新式<span lang="en">Durbin–Levinson update</span></h4><div class="pair"><p>设 aₙ,ⱼ 是 n 阶第 j 个系数，vₙ 是对应误差方差。由 v₀=γ(0) 起步，κₙ=[γ(n)−Σⱼ₌₁ⁿ⁻¹ aₙ₋₁,ⱼγ(n−j)]/vₙ₋₁。令 aₙ,ₙ=κₙ，aₙ,ⱼ=aₙ₋₁,ⱼ−κₙaₙ₋₁,ₙ₋ⱼ（j&lt;n），vₙ=vₙ₋₁(1−κₙ²)。递推要求作分母的 vₙ₋₁&gt;0。</p><p lang="en">Let aₙ,ⱼ be coefficient j at order n and vₙ the matching error variance. Start with v₀=γ(0) and compute κₙ=[γ(n)−Σⱼ₌₁ⁿ⁻¹ aₙ₋₁,ⱼγ(n−j)]/vₙ₋₁. Set aₙ,ₙ=κₙ, aₙ,ⱼ=aₙ₋₁,ⱼ−κₙaₙ₋₁,ₙ₋ⱼ for j&lt;n, and vₙ=vₙ₋₁(1−κₙ²). The denominator vₙ₋₁ must be positive.</p></div><p class="example-source">Review part 2 · PDF pp. 76–78</p></section><div class="example"><h4>课件例题 <span lang="en">/ Worked example</span></h4><p class="example-source">Lecture 7.pdf · PDF pp. 38–39</p><div class="pair"><p>给定 γ(0)=2、γ(1)=1、γ(2)=0.5，用 X₂、X₁ 预测零均值序列的 X₃。求两个预测系数。</p><p lang="en">Given γ(0)=2, γ(1)=1 and γ(2)=0.5, find the two coefficients for predicting X₃ from X₂ and X₁ in a zero-mean series.</p></div><details><summary>查看解法 <span lang="en">Solution</span></summary><div class="pair"><p>一步的系数 κ₁ = γ(1)/γ(0) = 0.5，误差方差为 2(1−0.5²) = 1.5。Durbin–Levinson 二阶更新的末项 κ₂ = (0.5−0.5×1)/1.5 = 0，第一项仍为 0.5。因此 X̂₃ = 0.5X₂。代回两条 Yule–Walker 方程都成立。</p><p lang="en">At order 1, κ₁ = γ(1)/γ(0) = 0.5 and the error variance is 2(1−0.5²) = 1.5. The order-2 Durbin–Levinson update gives κ₂ = (0.5−0.5×1)/1.5 = 0, leaving the first coefficient at 0.5. Thus X̂₃ = 0.5X₂, which satisfies both Yule–Walker equations.</p></div></details></div><details><summary>课件原文与页码 <span lang="en">Slide excerpts &amp; pages</span></summary><figure><figcaption>Lecture 7.pdf · PDF p. 38</figcaption><blockquote lang="en">According to the orthogonality principle, the coefficients satisfy the Yule-Walker equation:</blockquote></figure><figure><figcaption>Review part 2.pdf · PDF p. 76–78</figcaption><blockquote lang="en">To update the prediction error variance and prediction coefficients using recursive relationships.</blockquote></figure></details><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><blockquote>Yule-Walker方程与Durbin-Levinson算法：Yule-Walker方程通过自协方差函数矩阵来估计参数；Durbin-Levinson算法则通过逐步更新参数（从n=1递推至n=N）来简化计算量。</blockquote></details></article><article id="backcasting" data-number="12"><h3><b class="number">12</b> 逆向预测<span lang="en">Backcasting</span></h3><div class="pair"><p>逆向预测用较晚的观测推断较早的未知值。例如在观测 X₂,…,Xₙ 后估计 X₁。对平稳过程，最佳线性逆向预测可以用反转后的序列建立同类投影方程，因为实值过程的自协方差满足 γ(−k) = γ(k)。</p><p lang="en">Backcasting uses later observations to estimate earlier unknown values, such as estimating X₁ from X₂,…,Xₙ. For a real-valued stationary process, best linear backcasts can use the corresponding projection equations on the reversed sequence because γ(−k) = γ(k).</p></div><section class="subtopic" id="backcasting-1" data-number="12.1"><h4><b class="number">12.1</b> 逆向投影与均值处理<span lang="en">Backward projection &amp; centering</span></h4><div class="pair"><p>用 X₁,…,Xₙ 估计 X₀ 时，右侧协方差向量为 (γ(1),…,γ(n))ᵀ。若过程均值 μ 非零，先对每个输入减去 μ，算完线性组合后再加回 μ。</p><p lang="en">When estimating X₀ from X₁,…,Xₙ, the right-hand covariance vector is (γ(1),…,γ(n))ᵀ. If the process mean μ is nonzero, subtract it from each input and add it back after computing the linear combination.</p></div><p class="example-source">Review part 2 · PDF pp. 73–75</p></section><div class="example"><h4>课件例题 <span lang="en">/ Worked example</span></h4><p class="example-source">Review part 2.pdf · PDF p. 75</p><div class="pair"><p>给定 γ(0)=1、γ(1)=0.5、γ(2)=0.2、γ(3)=0，用 X₁、X₂、X₃ 逆向预测零均值序列的 X₀。</p><p lang="en">Given γ(0)=1, γ(1)=0.5, γ(2)=0.2 and γ(3)=0, backcast X₀ from X₁, X₂ and X₃ in a zero-mean series.</p></div><details><summary>查看解法 <span lang="en">Solution</span></summary><div class="pair"><p>用 γ(|i−j|) 构造左侧矩阵，右侧是 (0.5, 0.2, 0)ᵀ。解方程得 X̂₀ = (59/112)X₁ − (1/70)X₂ − (11/112)X₃。</p><p lang="en">The matrix entries are γ(|i−j|), and the right-hand side is (0.5, 0.2, 0)ᵀ. Solving gives X̂₀ = (59/112)X₁ − (1/70)X₂ − (11/112)X₃.</p></div></details></div><details><summary>课件原文与页码 <span lang="en">Slide excerpts &amp; pages</span></summary><figure><figcaption>Review part 2.pdf · PDF p. 73–75</figcaption><blockquote lang="en">The equation for backcasting is equivalent to the one-step ahead prediction.</blockquote></figure></details><details><summary>会议纪要原文 <span lang="en">Source excerpt</span></summary><blockquote>Backcasting逆向预测：Backcasting算法与常规预测方向相反，是利用当前值去预测过去的历史信号。</blockquote></details></article></section>
+<details id="notes"><summary>查看完整会议纪要 <span lang="en">Full meeting notes</span></summary><pre>**会议主题**：时间序列分析与神经网络期末复习讲座
+
+**发言人**：神明pray
+
+**会议摘要**：本次讲座详细说明了期末考试安排与评分构成，并系统回顾了神经网络、时间序列统计模型及预测方法的核心知识点，为期末考试提供复习指导。
+
+---
+
+### 一、期末考试与成绩评定安排
+
+#### 1. 考试时间与考场安排
+
+- **考试日期与时段**：期末考试定于本月7日举行，考试时长为2小时，具体时间为下午2点至4点。
+
+- **考场分配与查询**：因考生人数较多，考试分为三个不同地点的考场，学生需根据学号在学院公告中查询具体考场。
+
+#### 2. 考试纪律与注意事项
+
+- **可携带物品**：允许携带无AI功能的纯计算器及纸质复习资料（如作业、笔记、课件），严禁携带电脑、iPad等电子设备。
+
+- **试卷与答题规范**：考场提供草稿纸，答题卡页数充足（约10至15页）；考生需在答题卡上清晰填写姓名与学号，并在交卷时确保答题卡被考场工作人员收走。
+
+#### 3. 成绩构成与作业提交
+
+- **成绩权重分配**：期末考试占总成绩的15%，期中考试成绩与作业成绩各占25%。
+
+- **作业提交与成绩确认**：个人作业需确保全员提交，小组作业仅需组长提交一份即可；若系统显示成绩缺失，需向组长确认，系统内有成绩即代表全组获得同等分数。
+
+### 二、神经网络模型核心概念回顾
+
+#### 1. 标准神经网络与反向传播
+
+- **非线性转换机制**：标准统计模型依赖线性假设，而神经网络通过隐藏层将线性变换转换为非线性操作，利用激活函数判断神经元是否被输入激活。
+
+- **前向传播与反向传播**：信息按输入层到隐藏层再到输出层的顺序进行前向传播；反向传播则从输出层开始，利用链式法则将误差逐步传递回各层参数以计算梯度。
+
+- **参数更新逻辑**：通过最小化预测值与真实值之间的损失函数，利用学习率乘以梯度来迭代更新参数，直至损失函数达到最小值。
+
+#### 2. 循环神经网络与长短期记忆网络
+
+- **RNN的时序依赖**：循环神经网络通过连接隐藏层内的神经元，使当前时刻的神经元不仅能接收当前输入，还能接收前一时刻的隐藏状态，从而有效捕捉历史数据的相关性。
+
+- **LSTM的长程记忆**：长短期记忆网络使用门控机制替代简单的非线性变换，能够控制信息的传递路径，有效解决了RNN难以捕捉长时间序列信息的缺陷。
+
+#### 3. Transformer模型简介
+
+- **模型性能优势**：Transformer作为当前最先进的模型，在处理时间序列序列时往往能取得比RNN更好的性能表现。
+
+### 三、时间序列统计模型回顾
+
+#### 1. 基础模型与ARMA模型
+
+- **AR与MA模型区分**：自回归模型（AR）假设当前值依赖于历史数据，而移动平均模型（MA）则假设当前值受近期突发外部事件（如突发新闻）的随机冲击影响。
+
+- **ARMA模型与差分处理**：ARMA模型结合了AR与MA的特性，但在处理非平稳的真实世界信号时，通常需要先进行差分操作，转化为平稳过程后再使用ARMA模型进行分析。
+
+#### 2. 模型参数化简与性质判定
+
+- **参数冗余消除**：ARMA模型中存在参数冗余，需通过提取并移除AR部分与MA部分参数函数中的公因式来进行参数化简。
+
+- **平稳性与可逆性判定**：AR模型的平稳性取决于其特征多项式的根是否在单位圆外；MA模型的可逆性则取决于其参数模长是否小于1（即根在单位圆外）。
+
+- **ACF与PACF特征对比**：AR模型的ACF呈现逐渐衰减特征，而PACF在滞后阶数P处突然截断；MA模型的特征则与此相反。
+
+### 四、时间序列预测方法回顾
+
+#### 1. 线性预测与递归预测
+
+- **最佳线性预测器**：最佳线性预测器通过求解特定方程，旨在最小化预测值与实际值之间的均方误差。
+
+- **基于无限历史的递归预测**：在预测未来值时，假设历史数据无限长，利用条件期望计算未来值，并忽略发生在很久以前的随机冲击影响，通过递归方式逐步推导未来多步的预测结果。
+
+#### 2. 参数估计与逆向预测算法
+
+- **Yule-Walker方程与Durbin-Levinson算法**：Yule-Walker方程通过自协方差函数矩阵来估计参数；Durbin-Levinson算法则通过逐步更新参数（从n=1递推至n=N）来简化计算量。
+
+- **Backcasting逆向预测**：Backcasting算法与常规预测方向相反，是利用当前值去预测过去的历史信号。
+
+内容由 AI 生成，仅供参考</pre></details>
+</main>
+</div>
+<script>
+const search = document.querySelector('#search');
+const indexSearch = document.querySelector('#index-search');
+const indexStatus = document.querySelector('#index-status');
+const status = document.querySelector('#status');
+const empty = document.querySelector('#empty');
+const chapters = [...document.querySelectorAll('.chapter')];
+const navGroups = [...document.querySelectorAll('[data-nav]')];
+const links = [...document.querySelectorAll('nav a, .index-grid a')];
+const quickGroups = [...document.querySelectorAll('[data-quick-group]')];
+const normalize = text => text.normalize('NFKC').toLocaleLowerCase().replace(/[‐‑–—−]/g, '-');
+const topics = [...document.querySelectorAll('article')].map(article => ({
+  article,
+  link: document.querySelector('[data-link="' + article.id + '"]'),
+  quick: document.querySelector('[data-quick="' + article.id + '"]'),
+  numbers: [...article.querySelectorAll('[data-number]')].map(node => node.dataset.number),
+  text: normalize(article.textContent)
+}));
+function filter() {
+  const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
+  let count = 0;
+  for (const {article, link, quick, numbers, text} of topics) {
+    const allNumbers = [article.dataset.number, ...numbers];
+    const match = terms.every(term => {
+      const number = term.match(/^#?0*(\d{1,2})(\.\d+)?$/);
+      if (!number) return text.includes(term);
+      const primary = number[1].padStart(2, '0');
+      const key = primary + (number[2] || '');
+      return allNumbers.includes(key) || (!term.startsWith('#') && text.includes(term) && Number(number[1]) > topics.length);
+    });
+    article.hidden = link.hidden = quick.hidden = !match;
+    if (match) count++;
+  }
+  chapters.forEach((chapter, index) => {
+    chapter.hidden = !chapter.querySelector('article:not([hidden])');
+    navGroups[index].hidden = quickGroups[index].hidden = chapter.hidden;
+    document.querySelector('.quick a[href="#' + chapter.id + '"]').hidden = chapter.hidden;
+  });
+  empty.hidden = count !== 0;
+  status.textContent = indexStatus.textContent = count + ' 个知识点 / ' + count + ' topics';
+}
+function updateTarget() {
+  const target = location.hash.slice(1);
+  const section = document.getElementById(target);
+  if (section && (section.hidden || section.closest('article')?.hidden || section.closest('.chapter')?.hidden)) {
+    search.value = indexSearch.value = '';
+    filter();
+    section.scrollIntoView();
+  }
+  for (const link of links) {
+    if (link.hash === location.hash) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  }
+}
+search.addEventListener('input', () => {
+  indexSearch.value = search.value;
+  filter();
+});
+indexSearch.addEventListener('input', () => {
+  search.value = indexSearch.value;
+  filter();
+});
+document.querySelector('.reset').addEventListener('click', () => {
+  search.value = indexSearch.value = '';
+  filter();
+  indexSearch.focus();
+});
+window.addEventListener('hashchange', updateTarget);
+filter();
+updateTarget();
+</script>
+</body>
+</html>
